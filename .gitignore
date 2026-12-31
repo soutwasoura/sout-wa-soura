@@ -10,6 +10,8 @@ android/gen/
 android/classes/
 android/assets/www/
 *.apk
+# الـAPK اللي بيتنزّل من GitHub Pages لازم يكون متتبَّع
+!docs/sout-wa-soura.apk
 *.aab
 *.idsig
 
