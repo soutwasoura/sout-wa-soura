@@ -1,0 +1,19 @@
+# أسرار ومفاتيح — عمرها ما تترفع
+secret.env
+*.jks
+*.keystore
+*.p12
+
+# مخرجات البناء
+android/build/
+android/gen/
+android/classes/
+android/assets/www/
+*.apk
+*.aab
+*.idsig
+
+# نظام
+.DS_Store
+Thumbs.db
+node_modules/
